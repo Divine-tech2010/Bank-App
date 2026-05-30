@@ -1,0 +1,285 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+.six{
+    background-color: white;
+    color: rgb(39, 39, 107) ;
+    display: flex;
+    gap: 20px;
+    justify-content: start;  ;
+    align-items: center;
+    list-style: none; 
+    font-size: 12px;
+}
+
+.six li a{
+    cursor: pointer;  
+    text-decoration: none;  
+    color: inherit;
+    transition: .3s ease-in-out;
+}
+
+.six li a:hover {
+    border-bottom: 2px solid grey;
+}
+
+image{
+    width:20%;
+    height: 20%;
+}
+.one {
+  background-image: url("Opay Images/indexBanner.dd8ae3e.jpg"); 
+  background-size: cover;      
+  background-position: center;  
+  background-repeat: no-repeat;
+  padding: 10px;                
+  height: 300px;        
+}    
+
+.two{
+    color: white ;
+    justify-content: start;  ;
+    align-items: start;
+    list-style: none; ;
+    margin-left: 10px; 
+}
+.three{
+    color: rgb(39, 39, 107);
+    justify-content: start;  ;
+    align-items: start;
+    list-style: none; 
+    font-size: 12px;
+    width: 400px;
+    margin-left: 10px
+}
+.four{ 
+    margin-left: 10px;
+}
+.five{
+    display: flex;
+    gap: 10px;
+    justify-content: start;  
+    align-items: start;
+    list-style: none;
+    margin-left: none;
+}
+.seven{
+    height: 300px;
+}
+.nine{
+    background-color: white;
+    color:rgb(39, 39, 107) ;
+    font-weight: bold;
+    margin-left: 10px;
+}
+.eight{
+    background-color: #1dc99b;
+    height: 300px;
+}
+.ten{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+.eleven{
+    color: white;
+    font-size: 12px;
+    font-family: Graphik, sans-serif;
+    width: 350px;
+    margin-left: none;
+    padding: none;
+}
+.twelve{
+    color: white;
+    font-weight: bold;
+    margin-top: 80px;
+}  
+.thirteen{
+    background-color: white;
+    height: 300px;
+}
+.fourteen{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+.sixteen{
+    color:  #1dc99b ;
+    font-weight: bold;
+    margin-top: 80px;
+}
+.fifteen{
+     color:  rgb(39, 39, 107) ;
+    font-size: 12px;
+    font-family: Graphik, sans-serif;
+    width: 350px;
+    margin-left: none;
+    padding: none;
+}
+.seventeen{ 
+    background-color: #1dc99b;
+    height: 300px;
+}
+.eighteen{
+     display: flex;
+    gap: 10px;
+    list-style: none;
+}
+.nineteen{
+    color: white;
+    font-size: 12px;
+    font-family: Graphik, sans-serif;
+    width: 350px;
+    margin-left: none;
+    padding: none; 
+}
+.twenty{
+     color: white;
+    font-weight: bold;
+    margin-top: 80px;
+}
+.twenty-one{
+    background-color: #f1f1f1;
+    height: 200px;
+    margin-top: none;
+    padding:none;
+}
+.twenty-two{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin-left: 10px;
+}
+.twenty-three{
+    color: rgb(39, 39, 107);
+    font-size: 12px;
+    font-family: Graphik, sans-serif;
+    width: 350px;
+    margin-left: none;
+    padding: none; 
+}
+.twenty-four{
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.twenty-five{
+    color: rgb(39, 39, 107);
+    font-weight: bold;
+    width: 200px;
+    margin-top:none;
+    margin-left: 40px;
+}
+.twenty-six{
+    display: flex;
+    gap: 10px;
+    justify-content: start;  
+    align-items: start;
+    list-style: none;
+    margin-left: none;
+}
+.twenty-seven{
+    height: 300px;
+}
+.twenty-eight{
+     background-color: white;
+    color:rgb(39, 39, 107) ;
+    font-weight: bold;
+    margin-left: 10px;
+}
+.twenty-nine{
+    height: 350px;
+    background-color: #1dc99b;
+}
+.thirty{
+     display: flex;
+    gap: 10px;
+    list-style: none;
+    margin-left: 10px;
+}
+.thirty-one{
+    color: rgb(39, 39, 107);
+    font-weight: 100px;
+}
+.thirty-two{
+    color:white;
+    font-size: 16px;
+}
+.thirty-three{
+    color: white;
+    font-size: 12px;
+}
+.thirty-four{
+    width: 400px;
+    margin-right:20px
+}
+.thirty-five{
+    height: 250px;
+    background-color: white;
+}
+.thirty-six{
+     display: flex;
+    gap: 10px;
+    list-style: none;
+    margin-left: 10px;
+}
+.thirty-seven{
+    color: rgb(39, 39, 107);
+    font-size: 12px;
+}
+.thirty-eight{
+    color: rgb(39, 39, 107);
+    font-size: 10px;
+}
+.thirty-nine{
+    justify-content: center;  
+    align-items: center;
+    margin-top: 20px;
+}
+.forty{
+    background-color:#1dc99b;
+    height:140px;
+    margin-bottom: none;
+}
+.forty-one{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    justify-content: center;  
+    
+}
+.forty-two{
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+.forty-three{
+    color: white;
+    font-size: 8px;
+}
+.forty-four{
+    background-color:#d2f5ec;
+    height: 50px;
+    margin-top: none;
+}
+.forty-five{
+     display: flex;
+    gap: 10px;
+    list-style: none;
+    justify-content: space-between; 
+    align-items: center;
+    margin:5px;
+}
+ 
+#scroll a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    border: 2px solid black;
+    color: black;
+    background: whitesmoke;
+    border-radius: 50px;
+    padding: 4px;
+    position: absolute;
+    right: 10px;
+}

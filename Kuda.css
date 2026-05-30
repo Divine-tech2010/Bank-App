@@ -1,0 +1,121 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    margin-top: 0px;
+}
+section{
+    margin: 0px;
+    padding: 0px;
+    margin-top: 0px;
+}
+.one{
+    background-color: #f9f9f9;
+    font-family: sans-serif;
+}
+.two{
+    margin-top: 0px;
+    padding-top: 0px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
+}
+.three{
+    background-color: #f9f9f9;
+    color: #40196d;
+    Height: 28px;
+    display: flex;
+    gap: 20px;
+    justify-content: start;
+    align-items: center;
+    list-style: none;
+    font-size: 8px;
+    font-weight: bold;
+}
+.four{
+    margin-right: 220px;
+}
+.five{
+    background-color:#40196d;
+    color: #f9f9f9;
+    padding: 7.5px;
+    border-radius: 8px;
+}
+.six{
+    background-color: #f9f9f9;
+    height: 250px;
+    margin-top: 0px;
+}
+.seven{
+    margin-top: 0px;
+    padding-top: 0px;
+}
+.eight{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+}
+.nine{
+    width: 250px;
+    padding-right: 10px;
+}
+.ten{
+    color:#40196d;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+.eleven{
+    color: black;
+    font-family: sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+}
+.twelve{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;  
+    align-items: start;
+    list-style: none;
+    margin-left: 0px;
+    padding-left: 0px;
+}
+.thirteen{
+    display: flex;
+    gap: 10px;
+    justify-content: center;  
+    align-items: center;
+    list-style: none;
+    margin-top: 100px;
+}
+.fourteen{
+    font-size: 10px;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: #40196d;
+    background-color: white;
+    padding: 5px;
+    border-radius: 8px;
+}
+.fifteen{
+    display: flex;
+    gap: 10px;
+    justify-content: center;  
+    align-items: center;
+    list-style: none;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.sixteen{
+    color: #40196d;
+    font-family: sans-serif;
+    font-size: 8px;
+    text-decoration: underline;
+}
+.sixteen{
+    font-size: 10px;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: black;
+    background-color: #f9f9f9;
+    padding: 5px;
+    border-radius: 8px;
+}
