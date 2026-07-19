@@ -1,0 +1,77 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+body{
+    background-color: #1a1a1a;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+    max-width: fit-content;
+    width: 100%;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(18, 55px);
+    grid-template-rows: repeat(7, 55px) 15px 55px 55px;
+    gap: 3px;
+}
+.cell{
+    border-radius: 5px;
+    padding: 3px;
+    color: white;
+    font-size: 10px;
+}
+.cell .symbol{
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+}
+.cell .name{
+    font-size: 7px;
+    opacity: 0.7;
+    display: block;
+}
+
+.alkali{background-color: #3f7d6e;}
+.alkaline{background-color: #a1445a;}
+.transition{background-color: #5f5490;}
+.post{background-color: #3f7a52;}
+.metalloid{background-color: #9c8a3f;}
+.nonmetal{background-color: #35678f;}
+.noble{background-color: #8a3d47;}
+.lanthanide{background-color: #2f6f9c;}
+.actinide{background-color: #8a5a3a;}
+
+.legend{
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.legend-item{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+}
+.dot{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+@media (max-width: 100%){
+    .grid{
+        grid-template-columns: repeat(18, 32px);
+        grid-template-rows: repeat(7, 32px) 10px 32px 32px;
+    }
+    .cell .symbol{font-size: 11px;}
+    .cell .name{display: none;}
+}
+
+    
+
+

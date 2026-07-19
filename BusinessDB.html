@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Dasboard</title>
+    <link rel="stylesheet" href="BusinessDB.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+       <main class="dashboard">
+        <aside class="sidebar">
+            <div class="logo-area">
+                <div class="logo-icon"></div>
+                <div class="logo-text">BRAND <br> PROTECTOR</div>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-item active">
+                    <i class="fa-solid fa-chart-pie"></i> SUMMARY
+                </li>
+                <li class="nav-item">
+                    <i class="fa-solid fa-right-left"></i> TRANSACTION
+                </li>
+                <li class="nav-item">
+                    <i class="fa-solid fa-chart-simple"></i> STATISTICS
+                </li>
+                <li class="nav-item">
+                    <i class="fa-solid fa-box"></i> PRODUCT
+                </li>
+                <li class="nav-item">
+                    <i class="fa-solid fa-border-all"></i> CATEGORY
+                </li>
+            </ul>
+        </aside>
+
+        <div class="user-card">
+            <div class="user-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <span class="user-name">Sally Hawkins</span>
+            <span class="upgrade-badge">UPGRADE</span>
+        </div>
+
+        <section class="main-content">
+            <header class="header">
+                <h1>Business Dashboard</h1>
+                <div class="header-icons">
+                    <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                </div>
+            </header>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <h3>Customers</h3>
+                        <p>54,235</p>
+                    </div>
+                    <i class="fa-solid fa-users stat-icon"></i>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <h3>Income</h3>
+                        <p>$980,632</p>
+                    </div>
+                    <i class="fa-solid fa-money-bill-wave stat-icon"></i>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <h3>Products Sold</h3>
+                        <p>5,490</p>
+                    </div>
+                    <i class="fa-solid fa-box-open stat-icon"></i>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="section-title">Marketplace</h3>
+                <div class="marketplace-grid">
+    
+                    <div class="market-col-left">
+                        <div class="info-card">
+                            <div>
+                                <h4>Data Analytics<br>Overview</h4>
+                                <p>See how your account grow and how you can boost it.</p>
+                            </div>
+                            <div class="progress-circle">
+                                <div class="progress-inner">START</div>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div>
+                                <h4>Finance Flow</h4>
+                                <p style="font-size: 14.5px; color: #1e293b; font-weight:600; margin-top:8px;">$2,530</p>
+                                <p style="font: size 10.5px;; margin-top:2px;">September 2021</p>
+                            </div>
+                            <div class="bar-chart">
+                                <div class="bar" style="height: 15px;"></div>
+                                <div class="bar" style="height: 25px;"></div>
+                                <div class="bar" style="height: 10px;"></div>
+                                <div class="bar active" style="height: 35px;"></div>
+                                <div class="bar" style="height: 20px;"></div>
+                                <div class="bar" style="height: 30px;"></div>
+                                <div class="bar active" style="height: 40px;"></div>
+                                <div class="bar" style="height: 18px;"></div>
+                                <div class="bar" style="height: 12px;"></div>
+                                <div class="bar" style="height: 22px;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+        
+                    <div class="pro-card">
+                        <span class="pro-tag">UPGRADE TO PRO</span>
+                        <div class="bag-icon-wrapper">
+                            <i class="fa-solid fa-briefcase-medical"></i>
+                        </div>
+                        <h2>$29 p/m</h2>
+                        <p>100% insurance for your goods</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div>
+                <div class="orders-header">
+                    <h3 class="section-title" style="margin-bottom:0;">Recent Orders</h3>
+                    <a href="#" class="see-all">SEE ALL</a>
+                </div>
+
+                <div class="order-row">
+                    <span class="dark">#1235465</span>
+                    <span>DJI Mavic Pro 2</span>
+                    <span>Sep 16, 2021</span>
+                    <span class="dark">$42.00</span>
+                    <span class="status delivered">Delivered</span>
+                </div>
+                <div class="order-row">
+                    <span class="dark">#1235468</span>
+                    <span>iPad Pro 2017 Model</span>
+                    <span>Sep 15, 2021</span>
+                    <span class="dark">$932.00</span>
+                    <span class="status canceled">Canceled</span>
+                </div>
+            </div>
+        </section>
+
+    
+        <aside class="right-panel">
+            <h2>Summary</h2>
+
+        
+            <div class="balance-card">
+                <p>Your Balance</p>
+                <h1>$10 632.00</h1>
+                <div class="balance-stats">
+                    <span class="up"><i class="fa-solid fa-arrow-up"></i> $3,250.07</span>
+                    <span class="down"><i class="fa-solid fa-arrow-down"></i> $1,062.90</span>
+                </div>
+                <button class="add-btn">+</button>
+            </div>
+
+        
+            <div>
+                <div class="activity-header">
+                    <h3>Activity</h3>
+                    <a href="#" class="see-all">SEE ALL</a>
+                </div>
+
+                <div class="activity-item">
+                    <div class="activity-left">
+                        <div class="act-icon"><i class="fa-solid fa-arrow-right-from-bracket"></i></div>
+                        <div class="act-details">
+                            <h4>Withdraw Earning</h4>
+                            <p>12:40 am</p>
+                        </div>
+                    </div>
+                    <span class="act-price">$4,120</span>
+                </div>
+
+                <div class="activity-item">
+                    <div class="activity-left">
+                        <div class="act-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <div class="act-details">
+                            <h4>Paying Website tax</h4>
+                            <p>10:20 am</p>
+                        </div>
+                    </div>
+                    <span class="act-price negative">- $230</span>
+                </div>
+            </div>
+
+            
+            <div>
+                <div class="categories-header">
+                    <h3>Top Categories</h3>
+                    <p>Explore your top categories and keep shopping with cashback</p>
+                </div>
+
+                <div class="category-cards">
+                    <div class="cat-card yellow">
+                        <i class="fa-solid fa-shoe-prints"></i>
+                        <h4>Footwear</h4>
+                        <p>18,943 units</p>
+                    </div>
+                    <div class="cat-card green">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <h4>Accessories</h4>
+                        <p>26,061 units</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+</div>
+
+</body>
+</html>
